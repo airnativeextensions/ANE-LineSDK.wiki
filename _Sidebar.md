@@ -16,8 +16,8 @@ Usage
 
 1. [[Initialise the SDK|u.Initialise the SDK]]
 2. [[Logging in users|u.Login]]
-3. [[Getting user profiles|u.User Profile.md]]
-4. [[Managing access tokens|u.Access Token.md]]
+3. [[Getting user profiles|u.User Profile]]
+4. [[Managing access tokens|u.Access Token]]
 
 
 ---
