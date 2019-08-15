@@ -8,7 +8,7 @@ Setup
 2. [[Add the Extension|i.Add the Extension]]
   - [[iOS|i.Add the Extension#ios]]
   - [[Android|i.Add the Extension#android]]
-
+3. [[iOS Signing|i.iOS Signing]]
 
 --- 
 
